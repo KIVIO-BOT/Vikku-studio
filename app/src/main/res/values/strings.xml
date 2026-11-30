@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">VIKKU Studio</string>
+    <string name="app_tagline">Create. Customize. Build.</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_projects">Projects</string>
+    <string name="nav_apk_studio">APK Studio</string>
+    <string name="nav_code_studio">Code Studio</string>
+    <string name="nav_tools">Tools</string>
+    <string name="nav_settings">Settings</string>
+    <string name="cd_brand_logo">VIKKU Studio geometric V emblem</string>
+    <string name="cd_settings">Open settings</string>
+    <string name="cd_pet_companion">Interactive studio pet companion</string>
+</resources>
